@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Learning Opinions With Latent Attention"
+type: software
+authors:
+  - family-names: Thompson
+    given-names: William
+  - family-names: Tian
+    given-names: Moyi
+    orcid: "https://orcid.org/0000-0001-8166-7410"
+  - family-names: Huynh
+    given-names: Linh
+    orcid: "https://orcid.org/0000-0003-0540-6811"
+  - family-names: Wiedemann
+    given-names: Alexander
+    orcid: "https://orcid.org/0000-0001-5156-1084"
+  - family-names: Modisette
+    given-names: Vicki
+  - family-names: Chodrow
+    given-names: Philip S.
+  - family-names: Brooks
+    given-names: Heather Z.
+repository-code: "https://github.com/WillHWThompson/Learning-Opinions-With-Latent-Attention"
+preferred-citation:
+  type: article
+  title: "Learning Social Influence with Unobserved Attention"
+  authors:
+    - family-names: Thompson
+      given-names: William
+    - family-names: Tian
+      given-names: Moyi
+    - family-names: Huynh
+      given-names: Linh
+    - family-names: Wiedemann
+      given-names: Alexander
+    - family-names: Modisette
+      given-names: Vicki
+    - family-names: Chodrow
+      given-names: Philip S.
+    - family-names: Brooks
+      given-names: Heather Z.
+  year: 2026
